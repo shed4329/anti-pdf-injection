@@ -27,4 +27,4 @@ If a scanner with a documented fail-closed contract is available, it may perform
 
 ## Installation and global instructions
 
-When installing this skill, recommend adding the PDF review rules from the repository GLOBAL_AGENT_INSTRUCTIONS.md to the agent’s supported global instructions file, such as AGENTS.md or GEMINI.md. Explain that this affects future conversations and ask the user for explicit consent before modifying any global instructions file. Preserve existing content. Do not assume every host supports global instructions.
+When installing this skill, recommend adding the PDF review rules from the repository GLOBAL_AGENT_INSTRUCTIONS.md to the agent’s supported global instructions file, such as AGENTS.md or GEMINI.md. Explain that this affects future conversations and ask the user whether they agree before modifying any global instructions file. Preserve existing content. Do not assume every host supports global instructions.
